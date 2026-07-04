@@ -1,0 +1,76 @@
+.signup-page {
+  background: #080808;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.signup-card {
+  width: 420px;
+  background: #151515;
+
+  padding: 50px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow: 0 0 30px rgba(20,184,102,.15);
+}
+
+.signup-card h1 {
+  color: #14b866;
+  margin-bottom: 15px;
+}
+
+.signup-card h2 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.signup-card p {
+  color: #bdbdbd;
+  line-height: 1.6;
+}
+
+.spotify-signup {
+  width: 100%;
+  margin-top: 30px;
+  padding: 16px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: #14b866;
+  color: white;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.spotify-signup:hover {
+  background: #119d58;
+}
+
+.login-text {
+  margin-top: 25px;
+}
+
+.login-text a {
+  color: #14b866;
+  text-decoration: none;
+}

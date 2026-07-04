@@ -1,0 +1,45 @@
+.mood-section {
+  width: 100%;
+  margin-top: 60px;
+  text-align: center;
+}
+
+.mood-section h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 180px);
+  justify-content: center;
+  gap: 30px;
+}
+
+.mood-card {
+  background: #151515;
+  border: 1px solid #262626;
+  border-radius: 20px;
+  padding: 30px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mood-card:hover {
+  transform: translateY(-8px);
+  border-color: #0d8f55;
+  background: #1d1d1d;
+}
+
+.emoji {
+  font-size: 50px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.mood-card p {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}

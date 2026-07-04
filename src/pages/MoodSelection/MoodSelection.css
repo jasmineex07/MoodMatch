@@ -1,0 +1,30 @@
+.mood-page {
+  background: #080808;
+  min-height: 100vh;
+
+  padding: 120px 50px;
+
+  text-align: center;
+}
+
+.mood-page h1 {
+  color: white;
+  font-size: 48px;
+}
+
+.mood-page p {
+  color: #bdbdbd;
+  margin: 20px 0 50px;
+}
+
+.mood-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+
+  gap: 30px;
+
+  max-width: 1100px;
+
+  margin: auto;
+}

@@ -1,0 +1,28 @@
+.mood-card {
+  background: #151515;
+  border: 2px solid transparent;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  cursor: pointer;
+
+  text-align: center;
+
+  transition: .3s;
+}
+
+.mood-card:hover {
+  transform: translateY(-8px);
+  border-color: #14b866;
+}
+
+.mood-emoji {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.mood-card h3 {
+  color: white;
+}
